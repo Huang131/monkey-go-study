@@ -140,10 +140,10 @@ Documentation is located under `doc/`. Follow chapters in sequence:
 
 | Chapter | Topic | Core Concepts |
 |---|---|---|
-| [01_Lexer.md](doc/01_Lexer.md) | Lexical analysis & tokenization | Token, readChar, peekChar |
-| [02_Parser.md](doc/02_Parser.md) | Pratt‑Parser syntax parsing | precedence, prefix / infix parse functions |
-| [03_Evaluator.md](doc/03_Evaluator.md) | Recursive evaluation & closure | Environment, extendFunctionEnv, unwrapReturnValue |
-| [04_String_Array_Hash_Builtins.md](doc/04_String_Array_Hash_Builtins.md) | Strings, arrays, hashes, built‑ins | HashKey, Builtin, Hashable interface |
+| [01_Lexer.md](doc/01_词法分析器_Lexer.md) | Lexical analysis & tokenization | Token, readChar, peekChar |
+| [02_Parser.md](doc/02_语法解析器_Parser.md) | Pratt‑Parser syntax parsing | precedence, prefix / infix parse functions |
+| [03_Evaluator.md](doc/03_求值器_Evaluator.md) | Recursive evaluation & closure | Environment, extendFunctionEnv, unwrapReturnValue |
+| [04_String_Array_Hash_Builtins.md](doc/04_字符串与内置函数.md) | Strings, arrays, hashes, built‑ins | HashKey, Builtin, Hashable interface |
 
 ## Design Notes
 
