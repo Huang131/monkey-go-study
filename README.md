@@ -1,4 +1,7 @@
 # Monkey Interpreter
+![Go Test](https://github.com/Huang131/monkey-go-study/actions/workflows/go.yml/badge.svg)
+![Go Version](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go)
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
 一个用 Go 编写的解释器，基于《Writing An Interpreter In Go》实现。
 
